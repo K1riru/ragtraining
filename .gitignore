@@ -1,0 +1,6 @@
+/data/
+.env
+cli/__pycache__
+cli/lib/__pycache__
+cachecache/
+cache/
